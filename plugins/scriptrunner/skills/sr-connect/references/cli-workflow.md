@@ -410,7 +410,7 @@ Index, one file per connector type. The file name is `connectionType.name` from 
 | monday.com                                | `monday-com.md`                           | Platform's app, installed by an account admin first        | create only    |
 | NetSuite                                  | `netsuite.md`                             | Client credentials with a generated certificate            | no             |
 | Opsgenie                                  | `opsgenie.md`                             | API key from an API integration, plus region               | no             |
-| Salesforce                                | `salesforce.md`                           | Own Connected App                                          | create only    |
+| Salesforce                                | `salesforce.md`                           | Own External Client App or Connected App                   | create only    |
 | ServiceNow                                | `servicenow.md`                           | Own OAuth API endpoint for external clients                | create only    |
 | Slack                                     | `slack.md`                                | App ID, signing secret, bot token from own Slack app       | no             |
 | Statuspage                                | `statuspage.md`                           | API key                                                    | no             |

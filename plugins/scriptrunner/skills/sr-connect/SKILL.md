@@ -7,7 +7,7 @@ description: >-
     @sr-connect/cli. Use for any SRC, ScriptRunner Connect or Atlassian-integration question, and
     load references/ before running the CLI.
 metadata:
-    version: '1.35'
+    version: '1.36'
     minCliVersion: '0.8.0'
 ---
 
@@ -362,7 +362,7 @@ Source: https://docs.adaptavist.com/src/latest/connectors and the web applicatio
 | monday.com                                | OAuth 2.0, platform's app installed by an admin             | yes                                    |
 | NetSuite                                  | Client credentials with a generated certificate             | yes                                    |
 | Opsgenie                                  | API key                                                     | yes                                    |
-| Salesforce                                | OAuth 2.0, own Connected App                                | yes                                    |
+| Salesforce                                | OAuth 2.0, own External Client App or Connected App         | yes                                    |
 | ServiceNow                                | OAuth 2.0, own OAuth API endpoint                           | yes                                    |
 | Slack                                     | App ID, signing secret, bot token                           | yes                                    |
 | Statuspage                                | API key                                                     | yes                                    |

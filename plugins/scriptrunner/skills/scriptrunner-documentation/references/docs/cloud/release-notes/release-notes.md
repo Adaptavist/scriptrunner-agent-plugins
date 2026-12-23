@@ -26,7 +26,7 @@ ScriptRunner currently uses a Unirest version based on the 2.2.10 release from 2
 
 You will need to review your scripts that make HTTP requests against the Java HTTP client examples, update any affected scripts, and apply the documented fixes (which are safe to make before or after the Unirest upgrade).
 
-Check out [Advance notice: Unirest library upgrade](https://docs.adaptavist.com/sr4jc/latest/release-notes/breaking-changes#unirest-1gyrm3tq--en) in our Breaking Changes section for details on the upgrade and what you need to do. The deprecation report will soon flag any scripts that need updates, so you can focus only on those that require changes. We'll share more details in an upcoming announcement.
+Check out [Advance notice: Unirest library upgrade](https://docs.adaptavist.com/sr4jc/latest/release-notes/breaking-changes/advance-notice-unirest-library-upgrade) in our Breaking Changes section for details on the upgrade and what you need to do. The deprecation report will soon flag any scripts that need updates, so you can focus only on those that require changes. We'll share more details in an upcoming announcement.
 
 ### Atlassian Jira work item list endpoints deprecation
 

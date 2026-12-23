@@ -3,8 +3,8 @@
 - Platform: cloud
 - Space: SR4JC
 - Hierarchy: Release Notes > Breaking Changes
-- Doc ID: doc-sr4jc-bb200333-4112-4da3-8fce-208d8c293a15-57fb8acec2859199
-- Source: https://docs.adaptavist.com/sr4jc/latest/release-notes/breaking-changes#atlassian-3nchxxrb--en
+- Doc ID: doc-sr4jc-bb200333-4112-4da3-8fce-208d8c293a15-6083c76dec51f789
+- Source: https://docs.adaptavist.com/sr4jc/latest/release-notes/breaking-changes#atlassian-jira-work-item-list-endpoints-deprecation--en
 
 Atlassian has announced the deprecation of eight Jira Software REST endpoints that list work items for a board, sprint, epic, or backlog. Any scripts that use these endpoints in ScriptRunner features such as Script Console, Script Listeners, Scheduled Jobs, Scripted Fields, Behaviors, or Workflows will stop working and return the message `410 Gone`. For more details, refer to Atlassian's announcement in [CHANGE-3193](https://developer.atlassian.com/changelog/#CHANGE-3193).
 

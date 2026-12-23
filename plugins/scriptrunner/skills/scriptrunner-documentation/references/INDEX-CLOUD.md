@@ -1,6 +1,6 @@
 # Cloud Documentation Index
 
-Total pages: 147
+Total pages: 148
 
 | Title | Path | Source |
 | --- | --- | --- |
@@ -13,10 +13,11 @@ Total pages: 147
 | 2.3 Module: Introduction to Groovy for ScriptRunner Cloud | references/docs/cloud/training/course-script-runner-for-jira-cloud-for-intermediate-users/2-3-module-introduction-to-groovy-for-script-runner-cloud.md | https://docs.adaptavist.com/sr4jc/latest/training/course-scriptrunner-for-jira-cloud-for-intermediate-users/2.3-module-introduction-to-groovy-for-scriptrunner-cloud |
 | 2.4 Module: Modifying Existing Scripts | references/docs/cloud/training/course-script-runner-for-jira-cloud-for-intermediate-users/2-4-module-modifying-existing-scripts.md | https://docs.adaptavist.com/sr4jc/latest/training/course-scriptrunner-for-jira-cloud-for-intermediate-users/2.4-module-modifying-existing-scripts |
 | Adaptavist Bridge | references/docs/cloud/features/script-fragments/adaptavist-bridge.md | https://docs.adaptavist.com/sr4jc/latest/features/script-fragments#adaptavist-bridge--en |
+| Advance notice: Unirest library upgrade | references/docs/cloud/release-notes/breaking-changes/advance-notice-unirest-library-upgrade.md | https://docs.adaptavist.com/sr4jc/latest/release-notes/breaking-changes#advance-notice-unirest-library-upgrade--en |
 | Agile and Sprint Management | references/docs/cloud/features/script-runner-enhanced-search/script-runner-enhanced-search-jql-functions/agile-and-sprint-management.md | https://docs.adaptavist.com/sr4jc/latest/features/scriptrunner-enhanced-search#scriptrunner-enhanced-search-jql-functions--en#agile-and-sprint-management--en |
 | AI and Agents | references/docs/cloud/features/ai-and-agents.md | https://docs.adaptavist.com/sr4jc/latest/features/ai-and-agents |
 | Atlassian Epic and Parent Fields Jira REST API Deprecation | references/docs/cloud/release-notes/breaking-changes/atlassian-epic-and-parent-fields-jira-rest-api-deprecation.md | https://docs.adaptavist.com/sr4jc/latest/release-notes/breaking-changes#atlassian-epic-and-parent-fields-jira-rest-api-deprecation--en |
-| Atlassian Jira Work Item List Endpoints Deprecation | references/docs/cloud/release-notes/breaking-changes/atlassian-jira-work-item-list-endpoints-deprecation.md | https://docs.adaptavist.com/sr4jc/latest/release-notes/breaking-changes#atlassian-3nchxxrb--en |
+| Atlassian Jira Work Item List Endpoints Deprecation | references/docs/cloud/release-notes/breaking-changes/atlassian-jira-work-item-list-endpoints-deprecation.md | https://docs.adaptavist.com/sr4jc/latest/release-notes/breaking-changes#atlassian-jira-work-item-list-endpoints-deprecation--en |
 | Atlassian REST API Search Endpoints Deprecation | references/docs/cloud/release-notes/breaking-changes/atlassian-rest-api-search-endpoints-deprecation.md | https://docs.adaptavist.com/sr4jc/latest/release-notes/breaking-changes#atlassian-rest-api-search-endpoints-deprecation--en |
 | Atlassian's Transition to Forge Events and Missing Event Properties | references/docs/cloud/release-notes/breaking-changes/atlassians-transition-to-forge-events-and-missing-event-properties.md | https://docs.adaptavist.com/sr4jc/latest/release-notes/breaking-changes#atlassians-transition-to-forge-events-and-missing-event-properties--en |
 | Automatic Imports and Extension Methods | references/docs/cloud/hapi/automatic-imports-and-extension-methods.md | https://docs.adaptavist.com/sr4jc/latest/hapi#automatic-imports-and-extension-methods--en |

@@ -1420,17 +1420,17 @@
     "title": "Breaking Changes"
   },
   {
-    "docId": "doc-sr4jc-bb200333-4112-4da3-8fce-208d8c293a15-57fb8acec2859199",
+    "docId": "doc-sr4jc-c74314b5-a287-4c2f-aad8-84db006bd0ab-d14794719fccdbbd",
     "hierarchy": [
       "Release Notes",
       "Breaking Changes"
     ],
-    "pageId": "bb200333-4112-4da3-8fce-208d8c293a15-57fb8acec2859199",
+    "pageId": "c74314b5-a287-4c2f-aad8-84db006bd0ab-d14794719fccdbbd",
     "platform": "cloud",
-    "relativePath": "references/docs/cloud/release-notes/breaking-changes/atlassian-jira-work-item-list-endpoints-deprecation.md",
-    "sourceUrl": "https://docs.adaptavist.com/sr4jc/latest/release-notes/breaking-changes#atlassian-3nchxxrb--en",
+    "relativePath": "references/docs/cloud/release-notes/breaking-changes/advance-notice-unirest-library-upgrade.md",
+    "sourceUrl": "https://docs.adaptavist.com/sr4jc/latest/release-notes/breaking-changes#advance-notice-unirest-library-upgrade--en",
     "spaceKey": "SR4JC",
-    "title": "Atlassian Jira Work Item List Endpoints Deprecation"
+    "title": "Advance notice: Unirest library upgrade"
   },
   {
     "docId": "doc-sr4jc-649d35c5-eb21-4045-b84e-4c6359544b0a-5118dd42f5ee90c1",
@@ -1444,6 +1444,19 @@
     "sourceUrl": "https://docs.adaptavist.com/sr4jc/latest/release-notes/breaking-changes#atlassian-epic-and-parent-fields-jira-rest-api-deprecation--en",
     "spaceKey": "SR4JC",
     "title": "Atlassian Epic and Parent Fields Jira REST API Deprecation"
+  },
+  {
+    "docId": "doc-sr4jc-bb200333-4112-4da3-8fce-208d8c293a15-6083c76dec51f789",
+    "hierarchy": [
+      "Release Notes",
+      "Breaking Changes"
+    ],
+    "pageId": "bb200333-4112-4da3-8fce-208d8c293a15-6083c76dec51f789",
+    "platform": "cloud",
+    "relativePath": "references/docs/cloud/release-notes/breaking-changes/atlassian-jira-work-item-list-endpoints-deprecation.md",
+    "sourceUrl": "https://docs.adaptavist.com/sr4jc/latest/release-notes/breaking-changes#atlassian-jira-work-item-list-endpoints-deprecation--en",
+    "spaceKey": "SR4JC",
+    "title": "Atlassian Jira Work Item List Endpoints Deprecation"
   },
   {
     "docId": "doc-sr4jc-067021cd-6e0d-4cd6-93c9-be039be8636f-8a53e6df703cb384",
